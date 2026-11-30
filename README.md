@@ -1,4 +1,4 @@
-# Gara Gia Định — Website Cho Thuê Xe Tự Lái
+# Gara Gia Định - Website Cho Thuê Xe Tự Lái
 
 Dự án front-end cho thuê xe tự lái tại TP.HCM, xây dựng bằng React 18, TypeScript (`strict: true`), Vite, Tailwind CSS, React Router v6, `dnd-kit` và Vitest.
 
